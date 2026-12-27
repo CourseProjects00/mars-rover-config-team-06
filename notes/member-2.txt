@@ -1,0 +1,3 @@
+Member 2 (mobility-update)
+Updated Maximum Speed from 5 km/h to 8 km/h in rover_config.txt.
+This change prepares the mobility update for pull request review and the planned conflict exercise with Member 4.
