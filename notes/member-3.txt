@@ -1,0 +1,1 @@
+Member 3: Updated Communication range to 1000 m.
