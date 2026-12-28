@@ -1,5 +1,4 @@
 Project: Mars Rover 
-<<<<<<< HEAD
 Maximum Speed: 6 km/h 
 Communication Range: 1000 m 
 Navigation Mode: Autonomous 
